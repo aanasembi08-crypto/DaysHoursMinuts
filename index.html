@@ -1,0 +1,82 @@
+>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Countdown — Обратный отсчёт</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">COUNTDOWN</div>
+            <div class="subtitle">YOUR TIME. YOUR MOMENT.</div>
+        </header>
+
+        <section class="countdown">
+
+            <h1>Время до важного момента</h1>
+
+            <p class="description">
+                Каждый момент приближает нас к цели.
+            </p>
+
+            <div class="timer">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>ДНЕЙ</small>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>ЧАСОВ</small>
+                </div>
+
+                <div class="separator">:</div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>МИНУТ</small>
+                </div>
+
+            </div>
+
+            <div class="form">
+
+                <label for="eventName">Название события</label>
+                <input
+                    type="text"
+                    id="eventName"
+                    placeholder="Например, мой день рождения"
+                >
+
+                <label for="eventDate">Дата и время события</label>
+                <input type="datetime-local" id="eventDate">
+
+                <button id="startButton">Начать отсчёт</button>
+
+                <p id="message"></p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            MADE WITH TIME
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

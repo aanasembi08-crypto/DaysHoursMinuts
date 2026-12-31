@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111111;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.logo {
+    font-size: 22px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #777777;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.countdown {
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #888888;
+    margin-bottom: 55px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 65px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.time-box span {
+    font-size: 65px;
+    font-weight: 300;
+}
+
+.time-box small {
+    color: #777777;
+    letter-spacing: 3px;
+}
+
+.separator {
+    font-size: 40px;
+    color: #555555;
+    padding-bottom: 20px;
+}
+
+.form {
+    max-width: 420px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: #aaaaaa;
+    margin: 20px 0 10px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    background: #1c1c1c;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    background: white;
+    color: #111111;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #cccccc;
+}
+
+#message {
+    text-align: center;
+    color: #aaaaaa;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #555555;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 100px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 27px;
+    }
+
+    .timer {
+        gap: 12px;
+    }
+
+    .time-box span {
+        font-size: 42px;
+    }
+
+    .separator {
+        font-size: 25px;
+    }
+}
